@@ -1,0 +1,7 @@
+on: { issue_comment: { types: [created] } }
+permissions: { pull-requests: write }
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sanhacks3/f52-tidy-fbd0@main
